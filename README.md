@@ -1,5 +1,4 @@
-# 🌍
-Global Health Economic Impact Analytics Dashboard 2000-2025
+# 🌍 Global Health Economic Impact Analytics Dashboard 2000-2025
 
 <p align="center">
 
